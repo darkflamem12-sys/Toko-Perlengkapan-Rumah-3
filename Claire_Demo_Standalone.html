@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claire · Toko Perlengkapan Rumah</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f8f5ff;--card:#fff;--ink:#1c1b3a;--mut:#6b6990;--g:#4b3fd8;--g2:#efecff;--ac:#ff6f86;--ln:#e8e4f7;--m1:#ffdbe4;--m2:#d6e8ff;--sh:#4b3fd822;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12112a;--card:#1d1c3e;--ink:#f1efff;--mut:#a9a6d4;--g:#9a8cff;--g2:#2a2860;--ln:#302e66;--m1:#3a1f4a;--m2:#1c2f5a;--sh:#0006;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12112a;--card:#1d1c3e;--ink:#f1efff;--mut:#a9a6d4;--g:#9a8cff;--g2:#2a2860;--ln:#302e66;--m1:#3a1f4a;--m2:#1c2f5a;--sh:#0006;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;color:var(--ink);font-family:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;line-height:1.55;background:radial-gradient(900px 520px at 88% -4%,var(--m1),transparent 62%),radial-gradient(820px 520px at -6% 18%,var(--m2),transparent 62%),var(--bg)}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;padding:14px 20px 0}
+.nav{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:10px 12px 10px 18px;background:color-mix(in srgb,var(--card) 78%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--ln);border-radius:99px;box-shadow:0 10px 30px var(--sh)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo svg{width:46px;height:46px;flex:none;filter:drop-shadow(0 6px 10px #4b3fd855)}
+.logo b{font-family:Fraunces,Georgia,serif;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1;display:block}
+.logo small{display:block;font-size:11px;color:var(--mut);margin-top:3px}
+nav{display:flex;gap:6px;margin-left:auto}
+nav a{color:var(--mut);font-weight:600;text-decoration:none;padding:8px 14px;border-radius:99px}
+nav a:hover{background:var(--g2);color:var(--g)}
+.btn{border:1px solid var(--ln);background:var(--card);color:var(--ink);font:inherit;font-weight:700;padding:10px 20px;border-radius:99px;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.p{background:linear-gradient(135deg,#5b4df0,#8f7bff);color:#fff;border:0;box-shadow:0 8px 20px #5b4df055}
+.btn.a{background:linear-gradient(135deg,#ff6f86,#ff9a76);color:#fff;border:0;box-shadow:0 8px 20px #ff6f8655}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible,.add:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.cnt{background:#fff;color:#4b3fd8;border-radius:99px;padding:1px 9px;margin-left:6px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center;padding:56px 0 30px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--ln);border-radius:99px;padding:6px 16px 6px 8px;font-weight:600;font-size:14px;color:var(--mut)}
+.pill i{font-style:normal;background:var(--g2);border-radius:99px;padding:2px 10px;color:var(--g);font-weight:800}
+h1{font-family:Fraunces,Georgia,serif;font-size:clamp(42px,6.4vw,80px);line-height:1.02;letter-spacing:-.025em;margin:20px 0 18px;font-weight:800}
+h1 span{display:block;font-style:italic;font-weight:600;color:var(--g)}
+.hero p.d{font-size:18px;color:var(--mut);max-width:480px;margin:0 0 26px}
+.col{position:relative;aspect-ratio:1;width:min(470px,100%);margin:auto}
+.orb{position:absolute;inset:7%;border-radius:50%;background:linear-gradient(150deg,var(--card),var(--g2));box-shadow:0 40px 90px var(--sh),inset 0 -24px 50px #8f7bff33}
+.ico{position:absolute;display:grid;place-items:center;background:var(--card);border-radius:30px;box-shadow:0 18px 40px var(--sh);animation:fl 6s ease-in-out infinite}
+.i1{inset:25% 22%;font-size:clamp(90px,15vw,160px);border-radius:50%;background:none;box-shadow:none}
+.i2{left:0;top:10%;width:26%;aspect-ratio:1;font-size:clamp(34px,6vw,60px);transform:rotate(-10deg);animation-delay:-2s}
+.i3{right:0;bottom:12%;width:28%;aspect-ratio:1;font-size:clamp(36px,6.5vw,64px);transform:rotate(9deg);animation-delay:-4s}
+.i4{right:6%;top:4%;width:20%;aspect-ratio:1;font-size:clamp(26px,4.5vw,44px);transform:rotate(12deg);animation-delay:-1s}
+.bb{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,#b9f3e4aa 55%,#7fd9f755);border:1px solid #fff8}
+@keyframes fl{50%{translate:0 -12px}}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border:1px solid var(--ln);border-radius:30px;box-shadow:0 16px 40px var(--sh);margin:20px 0 10px}
+.pk{display:flex;gap:12px;align-items:center;padding:20px 22px;border-right:1px dashed var(--ln)}
+.pk:last-child{border:0}
+.pk i{font-style:normal;font-size:26px;width:48px;height:48px;flex:none;border-radius:16px;background:var(--g2);display:grid;place-items:center}
+.pk b{display:block;line-height:1.2}.pk span{font-size:13px;color:var(--mut)}
+h2{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;margin:64px 0 6px;line-height:1.1}
+.sub{color:var(--mut);margin:0 0 22px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tabs .btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 22px;grid-auto-flow:dense}
+.pc{background:var(--card);border-radius:34px;padding:10px;box-shadow:0 14px 34px var(--sh);display:flex;flex-direction:column;transition:transform .2s}
+.pc:hover{transform:translateY(-5px)}
+.pi{height:200px;border-radius:999px 999px 26px 26px;background:linear-gradient(160deg,var(--a),var(--b));display:grid;place-items:center;position:relative;overflow:hidden}
+.pi:after{content:"";position:absolute;width:70px;height:70px;border-radius:50%;left:14%;bottom:10%;background:radial-gradient(circle at 30% 30%,#fff,#fff0 70%);opacity:.8}
+.em{font-size:84px;filter:drop-shadow(0 12px 12px #0002);position:relative;z-index:1}
+.tag{position:absolute;top:16px;left:50%;translate:-50% 0;z-index:2;background:#ffffffd0;color:#1c1b3a;font-size:12px;font-weight:800;padding:4px 14px;border-radius:99px}
+.pb{padding:14px 14px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pb h3{margin:0;font-family:Fraunces,Georgia,serif;font-size:21px;line-height:1.2}
+.pb p{margin:0 0 8px;color:var(--mut);font-size:14px;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center}
+.pr{font-weight:800;font-size:19px}
+.add{width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:24px;cursor:pointer;transition:transform .15s,background .15s}
+.add:hover{background:var(--ac);color:#fff;transform:rotate(90deg)}
+.pc.big{grid-column:span 2;flex-direction:row}
+.pc.big .pi{flex:1;height:auto;min-height:280px}
+.pc.big .em{font-size:130px}
+.pc.big .pb{flex:1;justify-content:center;padding:20px 24px}
+.pc.big h3{font-size:30px}
+.how{margin:70px 0 50px;border-radius:40px;padding:44px;color:#fff;background:linear-gradient(120deg,#3b2fc0,#7a5cff 55%,#ff7a9a);position:relative;overflow:hidden}
+.how h2{margin:0 0 28px;color:#fff}
+.how:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:-80px;top:-100px;background:radial-gradient(circle at 30% 30%,#fff5,#fff0 70%)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+.stp{background:#ffffff1f;border:1px solid #ffffff44;border-radius:26px;padding:22px;backdrop-filter:blur(6px)}
+.stp i{font-style:normal;font-size:34px;display:block;margin-bottom:8px}
+.stp b{font-size:19px;display:block}.stp span{opacity:.9;font-size:15px}
+footer{padding:36px 0 44px;border-top:1px solid var(--ln);margin-top:20px}
+footer .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:var(--mut)}
+footer .logo svg{width:38px;height:38px}footer .logo b{font-size:24px}
+.ov{position:fixed;inset:0;background:#0007;z-index:50;display:none;justify-content:flex-end}
+.ov.on{display:flex}
+.dr{background:var(--card);width:min(460px,100%);height:100%;overflow:auto;padding:24px;padding-top:calc(24px + env(safe-area-inset-top,0px));animation:sl .25s}
+@keyframes sl{from{transform:translateX(40px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.dr{animation:none}html{scroll-behavior:auto}}
+.dr h3{margin:0 0 14px;font-size:24px}
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--ln)}
+.ci>i{font-style:normal;font-size:34px;background:var(--g2);border-radius:14px;width:56px;height:56px;display:grid;place-items:center}
+.ci div{flex:1}
+.q{display:flex;align-items:center;gap:8px}
+.q button{width:30px;height:30px;border-radius:9px;border:1px solid var(--ln);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:14px}
+input,textarea{width:100%;font:inherit;padding:11px 14px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.po{border:2px solid var(--ln);border-radius:16px;padding:12px;cursor:pointer;display:block;margin:0}
+.po input{width:auto;margin-right:6px}
+.po:has(input:checked){border-color:var(--g);background:var(--g2)}
+.po small{display:block;font-weight:400;color:var(--mut)}
+.tot{display:flex;justify-content:space-between;font-size:20px;font-weight:800;margin:18px 0}
+.qr{background:#fff;border-radius:18px;padding:14px;width:230px;margin:14px auto;text-align:center;color:#111}
+.qr svg{width:100%;height:auto;display:block}
+.err{color:#c0392b;font-size:14px;min-height:20px;margin-top:6px}
+.badge{display:inline-block;background:var(--g2);color:var(--g);font-weight:800;padding:4px 12px;border-radius:99px;font-size:14px}
+.tl{list-style:none;padding:0;margin:16px 0}
+.tl li{padding:8px 0 8px 34px;position:relative;color:var(--mut)}
+.tl li:before{content:"";position:absolute;left:6px;top:12px;width:16px;height:16px;border-radius:50%;border:2px solid var(--ln);background:var(--card)}
+.tl li.d{color:var(--ink);font-weight:700}
+.tl li.d:before{background:var(--g);border-color:var(--g)}
+.tr{display:flex;gap:10px;margin:14px 0}
+.tr input{flex:1}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--g);color:#fff;padding:12px 22px;border-radius:99px;font-weight:700;z-index:70;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:36px}.perks{grid-template-columns:1fr 1fr}.pk{border-right:0}.steps{grid-template-columns:1fr}.how{padding:28px}nav{display:none}.nav{padding-left:14px}.nav .btn.t{margin-left:auto}.pc.big{grid-column:span 1;flex-direction:column}.pc.big .pi{min-height:200px;flex:none}.pc.big .em{font-size:84px}}
+@media(prefers-reduced-motion:reduce){.ico{animation:none}.pc,.add,.btn{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset="1" stop-color="#2fd3c0"/></linearGradient>
+<linearGradient id="lg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6e0ff"/></linearGradient>
+<symbol id="lg" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="url(#lg1)"/><ellipse cx="17" cy="11" rx="8" ry="4" fill="#fff" opacity=".28" transform="rotate(-25 17 11)"/>
+<path d="M15 21c2-9 16-9 18 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M12 22h24l-3 16c-.3 1.4-1.2 2-2.6 2H17.6c-1.4 0-2.3-.6-2.6-2z" fill="url(#lg2)"/>
+<path d="M13.5 26h21" stroke="#7a5cff" stroke-width="1.6" opacity=".45"/>
+<circle cx="35" cy="12" r="3.4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="40" cy="19" r="1.8" fill="#fff"/>
+<path d="M10 11l1.2 2.8L14 15l-2.8 1.2L10 19l-1.2-2.8L6 15l2.8-1.2z" fill="#ffd36e"/></symbol></defs></svg>
+
+<header><div class="nav">
+<a class="logo" href="#" aria-label="Claire, beranda"><svg><use href="#lg"/></svg><span><b>claire</b><small>toko perlengkapan rumah</small></span></a>
+<nav><a href="#">Beranda</a><a href="#produk">Produk</a><a href="#cara">Cara belanja</a><a href="#" onclick="openTrack();return false">Lacak pesanan</a></nav>
+<button class="btn t" onclick="openTrack()">Lacak</button>
+<button class="btn p" onclick="openCart()">🛒 Keranjang <span class="cnt" id="cnt">0</span></button>
+</div></header>
+
+<main class="w">
+<section class="hero">
+<div>
+<span class="pill"><i>Baru</i> <span><b id="np">0</b> produk pilihan untuk rumahmu</span></span>
+<h1>Rumah rapi, hati tenang.<span>Semua ada di Claire.</span></h1>
+<p class="d">Ember, sapu, baskom, dan gayung berkualitas dengan harga bersahabat. Bayar pakai QRIS atau COD, barang diantar ke rumah.</p>
+<a href="#produk" class="btn p" style="text-decoration:none;display:inline-block;padding:14px 28px">Belanja sekarang</a>
+<a href="#cara" class="btn" style="text-decoration:none;display:inline-block;padding:14px 28px;margin-left:8px">Cara belanja</a>
+</div>
+<div class="col" aria-hidden="true">
+<div class="orb"></div>
+<div class="ico i1">🪣</div><div class="ico i2">🧹</div><div class="ico i3">🥣</div><div class="ico i4">🥄</div>
+<span class="bb" style="width:34px;height:34px;left:14%;bottom:20%"></span><span class="bb" style="width:20px;height:20px;left:30%;bottom:8%"></span><span class="bb" style="width:46px;height:46px;right:12%;top:30%"></span><span class="bb" style="width:14px;height:14px;left:42%;top:3%"></span>
+</div>
+</section>
+
+<section class="perks">
+<div class="pk"><i>🚚</i><div><b>Antar ke rumah</b><span>Praktis, tanpa antre</span></div></div>
+<div class="pk"><i>📲</i><div><b>Bayar QRIS</b><span>Scan, langsung beres</span></div></div>
+<div class="pk"><i>💵</i><div><b>COD</b><span>Bayar saat barang tiba</span></div></div>
+<div class="pk"><i>💬</i><div><b>Chat WhatsApp</b><span>Tanya stok kapan saja</span></div></div>
+</section>
+
+<h2 id="produk">Pilihan untuk rumahmu</h2>
+<p class="sub">Dari ember sampai gayung, semua kebutuhan bersih-bersih ada di sini.</p>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="grid"></div>
+
+<section class="how" id="cara">
+<h2>Belanja di Claire itu gampang</h2>
+<div class="steps">
+<div class="stp"><i>🧺</i><b>Pilih produk</b><span>Tambahkan ember, sapu, baskom, atau gayung ke keranjang.</span></div>
+<div class="stp"><i>📝</i><b>Isi data pengiriman</b><span>Nama, nomor WhatsApp, dan alamat lengkap.</span></div>
+<div class="stp"><i>💳</i><b>QRIS atau COD</b><span>Scan QRIS sekarang, atau bayar tunai saat barang tiba.</span></div>
+</div>
+</section>
+</main>
+
+<footer><div class="w"><a class="logo" href="#"><svg><use href="#lg"/></svg><span><b>claire</b></span></a><span>Pembayaran QRIS pada demo ini bersifat simulasi.</span></div></footer>
+
+<div class="ov" id="ovCart" onclick="if(event.target===this)closeAll()"><div class="dr" role="dialog" aria-label="Keranjang" id="drCart"></div></div>
+<div class="ov" id="ovTrack" onclick="if(event.target===this)closeAll()"><div class="dr" role="dialog" aria-label="Lacak pesanan" id="drTrack"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const P=[
+{id:1,n:"Ember Plastik 12 Liter",c:"Ember",e:"🪣",p:25000,d:"Tebal, kuat, dengan gagang kokoh.",bg:"#dbeafe"},
+{id:2,n:"Ember Cor Hitam 20 Liter",c:"Ember",e:"🪣",p:38000,d:"Ukuran besar untuk cucian dan pel.",bg:"#e5e7eb"},
+{id:3,n:"Sapu Ijuk Gagang Kayu",c:"Sapu",e:"🧹",p:22000,d:"Ijuk rapat, cocok untuk halaman.",bg:"#fde7c8"},
+{id:4,n:"Sapu Lantai Lembut",c:"Sapu",e:"🧹",p:19000,d:"Bulu halus untuk lantai keramik.",bg:"#fbd5d5"},
+{id:5,n:"Baskom Plastik Besar",c:"Baskom",e:"🥣",p:18000,d:"Serbaguna untuk dapur dan mencuci.",bg:"#d9f2e1"},
+{id:6,n:"Baskom Set 3 Ukuran",c:"Baskom",e:"🥣",p:32000,d:"Tiga ukuran, bisa disusun hemat tempat.",bg:"#e7defa"},
+{id:7,n:"Gayung Plastik Gagang Panjang",c:"Gayung",e:"🥄",p:8000,d:"Ringan dan nyaman digenggam.",bg:"#cdeff5"},
+{id:8,n:"Gayung Mandi Motif",c:"Gayung",e:"🥄",p:10000,d:"Warna cerah, tahan lama.",bg:"#fcebb4"}
+];
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+const WA="6281234567890";
+let cart={},cat="Semua",orders=[],pay="qris";
+const $=id=>document.getElementById(id);
+const ST=["Pesanan diterima","Pembayaran dikonfirmasi","Sedang dikemas","Dalam pengiriman","Selesai"];
+
+document.getElementById("np").textContent=P.length;
+function tabs(){const cs=["Semua",...new Set(P.map(x=>x.c))];
+$("tabs").innerHTML=cs.map(c=>`<button class="btn" aria-pressed="${c==cat}" onclick="cat='${c}';tabs();grid()">${c}</button>`).join("")}
+function grid(){const T=[["#ffd3dc","#ffeef1"],["#c6efe6","#eafaf6"],["#d8d2ff","#f1efff"],["#ffe7b0","#fff6dc"]];$("grid").innerHTML=P.filter(x=>cat=="Semua"||x.c==cat).map((x,i)=>{const t=T[i%4];return `<article class="pc${i==0&&cat=="Semua"?" big":""}" style="--a:${t[0]};--b:${t[1]}"><div class="pi"><span class="tag">${x.c}</span><span class="em">${x.e}</span></div><div class="pb"><h3>${x.n}</h3><p>${x.d}</p><div class="row"><span class="pr">${rp(x.p)}</span><button class="add" onclick="add(${x.id})" aria-label="Tambah ${x.n} ke keranjang">+</button></div></div></article>`}).join("")}
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),1800)}
+function add(id){cart[id]=(cart[id]||0)+1;upd();toast("Ditambahkan ke keranjang")}
+function chg(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];upd();renderCart()}
+const items=()=>Object.keys(cart).map(i=>({...P.find(p=>p.id==i),q:cart[i]}));
+const total=()=>items().reduce((s,i)=>s+i.p*i.q,0);
+function upd(){$("cnt").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function closeAll(){$("ovCart").classList.remove("on");$("ovTrack").classList.remove("on")}
+function openCart(){renderCart();closeAll();$("ovCart").classList.add("on")}
+function renderCart(){const it=items();
+if(!it.length){$("drCart").innerHTML=`<h3>🛒 Keranjang</h3><p>Keranjang masih kosong. Pilih produk dulu.</p><button class="btn" onclick="closeAll()">Tutup</button>`;return}
+$("drCart").innerHTML=`<h3>🛒 Keranjang</h3>`+it.map(i=>`<div class="ci"><i>${i.e}</i><div><b>${i.n}</b><br>${rp(i.p)}</div><div class="q"><button onclick="chg(${i.id},-1)" aria-label="Kurangi">−</button>${i.q}<button onclick="chg(${i.id},1)" aria-label="Tambah">+</button></div></div>`).join("")+
+`<div class="tot"><span>Total</span><span>${rp(total())}</span></div>
+<label for="nm">Nama</label><input id="nm" autocomplete="name">
+<label for="hp">Nomor WhatsApp</label><input id="hp" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel">
+<label for="al">Alamat lengkap</label><textarea id="al" rows="3" autocomplete="street-address"></textarea>
+<label>Metode pembayaran</label>
+<div class="pay"><label class="po"><input type="radio" name="pm" value="qris" ${pay=="qris"?"checked":""} onchange="pay='qris'">QRIS<small>Scan &amp; bayar sekarang</small></label>
+<label class="po"><input type="radio" name="pm" value="cod" ${pay=="cod"?"checked":""} onchange="pay='cod'">COD<small>Bayar tunai saat tiba</small></label></div>
+<div class="err" id="err"></div>
+<button class="btn p" style="width:100%;margin-top:8px" onclick="checkout()">Checkout</button>
+<button class="btn" style="width:100%;margin-top:8px" onclick="closeAll()">Lanjut belanja</button>`}
+function checkout(){const nm=$("nm").value.trim(),hp=$("hp").value.trim(),al=$("al").value.trim();
+if(!nm||!/^(\+62|62|0)8\d{7,11}$/.test(hp.replace(/[\s-]/g,""))||al.length<8){$("err").textContent="Lengkapi nama, nomor WhatsApp yang valid (08...), dan alamat.";return}
+const o={code:"CLR-"+Math.random().toString(36).slice(2,7).toUpperCase(),nm,hp,al,pay,it:items(),t:total(),s:0,paid:pay=="cod"};
+orders.push(o);cart={};upd();
+if(pay=="qris")showQris(o);else done(o)}
+function qrSvg(seed){let s=0;for(const c of seed)s=(s*31+c.charCodeAt(0))>>>0;const r=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;const N=25;let d="";
+const fin=(x,y)=>x<7&&y<7||x>N-8&&y<7||x<7&&y>N-8;
+for(let y=0;y<N;y++)for(let x=0;x<N;x++){if(fin(x,y))continue;if(r()>.52)d+=`<rect x="${x}" y="${y}" width="1" height="1"/>`}
+const f=(x,y)=>`<rect x="${x}" y="${y}" width="7" height="7"/><rect x="${x+1}" y="${y+1}" width="5" height="5" fill="#fff"/><rect x="${x+2}" y="${y+2}" width="3" height="3"/>`;
+return `<svg viewBox="-1 -1 ${N+2} ${N+2}" shape-rendering="crispEdges" role="img" aria-label="Kode QRIS simulasi"><rect x="-1" y="-1" width="${N+2}" height="${N+2}" fill="#fff"/><g fill="#111">${d}${f(0,0)}${f(N-7,0)}${f(0,N-7)}</g></svg>`}
+function showQris(o){$("drCart").innerHTML=`<h3>Bayar dengan QRIS</h3><p>Pesanan <b>${o.code}</b>. Scan kode di bawah dengan aplikasi e-wallet atau mobile banking.</p>
+<div class="qr"><b>QRIS · CLAIRE</b>${qrSvg(o.code)}<b>${rp(o.t)}</b><br><small>Kode simulasi untuk demo</small></div>
+<button class="btn p" style="width:100%" onclick="confirmPay('${o.code}')">Saya sudah bayar</button>
+<button class="btn" style="width:100%;margin-top:8px" onclick="done(orders.find(x=>x.code=='${o.code}'),true)">Bayar nanti</button>`}
+function confirmPay(c){const o=orders.find(x=>x.code==c);o.paid=true;o.s=1;done(o)}
+function done(o,later){const msg=encodeURIComponent(`Halo Claire, saya ${o.nm}. Pesanan ${o.code} (${o.it.map(i=>i.q+"x "+i.n).join(", ")}). Total ${rp(o.t)}. Metode: ${o.pay.toUpperCase()}.`);
+$("drCart").innerHTML=`<h3>✅ Pesanan dibuat</h3><p>Kode pesanan: <span class="badge">${o.code}</span></p>
+<p>Total ${rp(o.t)} · ${o.pay=="cod"?"Bayar tunai ke kurir saat barang tiba (COD)":o.paid?"Pembayaran QRIS dikonfirmasi":"Menunggu pembayaran QRIS"}</p>
+<p>Simpan kode pesanan untuk melacak status.</p>
+<a class="btn a" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${msg}">Hubungi Claire via WhatsApp</a>
+<button class="btn p" style="width:100%;margin-top:8px" onclick="openTrack('${o.code}')">Lacak pesanan</button>
+<button class="btn" style="width:100%;margin-top:8px" onclick="closeAll()">Tutup</button>`}
+function openTrack(code){closeAll();$("ovTrack").classList.add("on");renderTrack(code||"")}
+function renderTrack(code,msg){const o=orders.find(x=>x.code==code.toUpperCase().trim());
+let body="";
+if(o){body=`<p><b>${o.code}</b> · ${o.nm}<br>${o.it.map(i=>i.q+"x "+i.n).join(", ")}<br>Total ${rp(o.t)} · ${o.pay.toUpperCase()} · <span class="badge">${o.paid?"Lunas / COD":"Belum bayar"}</span></p>
+<ul class="tl">${ST.map((s,i)=>`<li class="${i<=o.s?"d":""}">${s}</li>`).join("")}</ul>
+${o.s<4?`<button class="btn" onclick="adv('${o.code}')">Simulasikan update status</button>`:""}`}
+else if(msg)body=`<div class="err">${msg}</div>`;
+$("drTrack").innerHTML=`<h3>🔎 Lacak pesanan</h3><div class="tr"><input id="tc" placeholder="Contoh: CLR-AB12C" value="${code}" aria-label="Kode pesanan"><button class="btn p" onclick="lookup()">Cari</button></div>${body}<button class="btn" style="width:100%;margin-top:14px" onclick="closeAll()">Tutup</button>`}
+function lookup(){const c=$("tc").value;renderTrack(c,orders.some(x=>x.code==c.toUpperCase().trim())?"":"Kode pesanan tidak ditemukan. Periksa lagi kodenya.")}
+function adv(c){const o=orders.find(x=>x.code==c);if(o.s<4)o.s++;if(o.s>=1)o.paid=true;renderTrack(c)}
+document.addEventListener("keydown",e=>{if(e.key=="Escape")closeAll()});
+tabs();grid();
+</script>
+</body>
+</html>

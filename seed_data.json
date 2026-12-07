@@ -1,0 +1,80 @@
+{
+  "store": {
+    "name": "Claire",
+    "wa": "6281234567890"
+  },
+  "products": [
+    {
+      "id": 1,
+      "n": "Ember Plastik 12 Liter",
+      "c": "Ember",
+      "e": "🪣",
+      "p": 25000,
+      "d": "Tebal, kuat, dengan gagang kokoh.",
+      "bg": "#dbeafe"
+    },
+    {
+      "id": 2,
+      "n": "Ember Cor Hitam 20 Liter",
+      "c": "Ember",
+      "e": "🪣",
+      "p": 38000,
+      "d": "Ukuran besar untuk cucian dan pel.",
+      "bg": "#e5e7eb"
+    },
+    {
+      "id": 3,
+      "n": "Sapu Ijuk Gagang Kayu",
+      "c": "Sapu",
+      "e": "🧹",
+      "p": 22000,
+      "d": "Ijuk rapat, cocok untuk halaman.",
+      "bg": "#fde7c8"
+    },
+    {
+      "id": 4,
+      "n": "Sapu Lantai Lembut",
+      "c": "Sapu",
+      "e": "🧹",
+      "p": 19000,
+      "d": "Bulu halus untuk lantai keramik.",
+      "bg": "#fbd5d5"
+    },
+    {
+      "id": 5,
+      "n": "Baskom Plastik Besar",
+      "c": "Baskom",
+      "e": "🥣",
+      "p": 18000,
+      "d": "Serbaguna untuk dapur dan mencuci.",
+      "bg": "#d9f2e1"
+    },
+    {
+      "id": 6,
+      "n": "Baskom Set 3 Ukuran",
+      "c": "Baskom",
+      "e": "🥣",
+      "p": 32000,
+      "d": "Tiga ukuran, bisa disusun hemat tempat.",
+      "bg": "#e7defa"
+    },
+    {
+      "id": 7,
+      "n": "Gayung Plastik Gagang Panjang",
+      "c": "Gayung",
+      "e": "🥄",
+      "p": 8000,
+      "d": "Ringan dan nyaman digenggam.",
+      "bg": "#cdeff5"
+    },
+    {
+      "id": 8,
+      "n": "Gayung Mandi Motif",
+      "c": "Gayung",
+      "e": "🥄",
+      "p": 10000,
+      "d": "Warna cerah, tahan lama.",
+      "bg": "#fcebb4"
+    }
+  ]
+}
